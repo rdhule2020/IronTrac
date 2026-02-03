@@ -1,0 +1,158 @@
+2026-02-03 22:39:30.201 [main] DEBUG
+			org.testng.TestNG:82 - suiteXmlPath: "C:\Users\RAHUL\IronTrac\IronTrac\ListManagerSuite.xml"
+2026-02-03 22:39:34.312 [main] INFO 
+			org.testng.internal.Utils:112 - [TestNG] Running:
+  C:\Users\RAHUL\IronTrac\IronTrac\ListManagerSuite.xml
+
+2026-02-03 22:39:35.100 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:75 - Launch browser
+2026-02-03 22:39:49.836 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:89 - Navigate to url for IronTrac
+2026-02-03 22:39:55.534 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:39:59.805 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:135 - Click Submit
+2026-02-03 22:40:01.192 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:137 - Enter Password
+2026-02-03 22:40:01.406 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:139 - Click Continue
+2026-02-03 22:40:07.807 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:41:08.422 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:41:13.102 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:152 - Verify user landed on login page or not
+2026-02-03 22:41:14.591 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:154 - User Signed Out successfully
+2026-02-03 22:41:14.602 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:41:15.010 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:135 - Click Submit
+2026-02-03 22:41:15.237 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:137 - Enter Password
+2026-02-03 22:41:16.632 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:139 - Click Continue
+2026-02-03 22:41:16.821 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:42:18.581 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:42:25.276 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:152 - Verify user landed on login page or not
+2026-02-03 22:42:26.922 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:154 - User Signed Out successfully
+2026-02-03 22:42:26.929 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:42:27.728 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:135 - Click Submit
+2026-02-03 22:42:28.091 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:137 - Enter Password
+2026-02-03 22:42:30.266 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:139 - Click Continue
+2026-02-03 22:42:30.453 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:43:31.009 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:43:41.267 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:44:41.685 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:45:42.623 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:45:53.117 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:75 - Launch browser
+2026-02-03 22:45:58.066 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:89 - Navigate to url for IronTrac
+2026-02-03 22:46:02.456 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:133 - Enter Username
+2026-02-03 22:46:06.161 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:135 - Click Submit
+2026-02-03 22:46:08.123 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:137 - Enter Password
+2026-02-03 22:46:08.303 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:139 - Click Continue
+2026-02-03 22:46:15.281 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:20 - Remove Existing Tenant
+2026-02-03 22:47:15.830 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:149 - Click on Signout
+2026-02-03 22:47:19.868 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:152 - Verify user landed on login page or not
+2026-02-03 22:47:21.391 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:154 - User Signed Out successfully
+2026-02-03 22:47:21.396 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:133 - Enter Username
+2026-02-03 22:47:21.714 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:135 - Click Submit
+2026-02-03 22:47:23.425 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:137 - Enter Password
+2026-02-03 22:47:23.791 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:139 - Click Continue
+2026-02-03 22:47:24.191 [main] INFO 
+			testCases.LM_TC002_VerifyUpdateScrapReason:20 - Remove Existing Tenant
+2026-02-03 22:48:09.029 [main] DEBUG
+			org.testng.TestNG:82 - suiteXmlPath: "C:\Users\RAHUL\IronTrac\IronTrac\LM_TC001.xml"
+2026-02-03 22:48:10.197 [main] INFO 
+			org.testng.internal.Utils:112 - [TestNG] Running:
+  C:\Users\RAHUL\IronTrac\IronTrac\LM_TC001.xml
+
+2026-02-03 22:48:10.704 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:75 - Launch browser
+2026-02-03 22:48:14.412 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:89 - Navigate to url for IronTrac
+2026-02-03 22:48:23.798 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:48:27.803 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:135 - Click Submit
+2026-02-03 22:48:29.146 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:137 - Enter Password
+2026-02-03 22:48:29.354 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:139 - Click Continue
+2026-02-03 22:48:35.897 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:48:41.232 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:28 - Select Recert Tenant / Send Tenant Name as Recert
+2026-02-03 22:48:42.008 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:31 - Click Settings
+2026-02-03 22:49:43.044 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:49:47.067 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:152 - Verify user landed on login page or not
+2026-02-03 22:49:48.538 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:154 - User Signed Out successfully
+2026-02-03 22:52:30.817 [main] DEBUG
+			org.testng.TestNG:82 - suiteXmlPath: "C:\Users\RAHUL\IronTrac\IronTrac\LM_TC001.xml"
+2026-02-03 22:52:31.895 [main] INFO 
+			org.testng.internal.Utils:112 - [TestNG] Running:
+  C:\Users\RAHUL\IronTrac\IronTrac\LM_TC001.xml
+
+2026-02-03 22:52:32.434 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:75 - Launch browser
+2026-02-03 22:52:35.798 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:89 - Navigate to url for IronTrac
+2026-02-03 22:52:40.521 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:133 - Enter Username
+2026-02-03 22:52:45.274 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:135 - Click Submit
+2026-02-03 22:52:47.290 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:137 - Enter Password
+2026-02-03 22:52:47.503 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:139 - Click Continue
+2026-02-03 22:52:54.049 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:25 - Remove Existing Tenant
+2026-02-03 22:52:59.928 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:28 - Select Recert Tenant / Send Tenant Name as Recert
+2026-02-03 22:53:00.450 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:31 - Click Settings
+2026-02-03 22:53:00.613 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:33 - Click ListManager
+2026-02-03 22:53:00.887 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:35 - Click On Part Categories
+2026-02-03 22:53:02.186 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:40 - Click on Scrap Reasons
+2026-02-03 22:53:02.563 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:43 - click on Add reason
+2026-02-03 22:54:03.202 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:149 - Click on Signout
+2026-02-03 22:54:06.397 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:152 - Verify user landed on login page or not
+2026-02-03 22:54:08.192 [main] INFO 
+			testCases.LM_TC001_VerifyScrapReasonFunctionality:154 - User Signed Out successfully

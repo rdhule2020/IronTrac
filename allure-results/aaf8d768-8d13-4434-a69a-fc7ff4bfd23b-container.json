@@ -1,0 +1,1 @@
+{"uuid":"aaf8d768-8d13-4434-a69a-fc7ff4bfd23b","name":"testBase.BaseClass.LogOut","children":["def9b87f-3609-4ade-9cf9-b8118d6e7fbb"],"description":"","befores":[],"afters":[{"name":"LogOut","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767886365025,"stop":1767886369416}],"start":1767886365025,"stop":1767886369416}

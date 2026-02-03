@@ -1,0 +1,1 @@
+{"uuid":"d8407f5f-2bc4-403b-bc69-3ca8a27052a4","name":"testBase.BaseClass.Login","children":["fb6e3eb9-e23d-4997-a255-17b86a977c8d"],"description":"","befores":[{"name":"Login","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766426073188,"stop":1766426078672}],"afters":[],"start":1766426073188,"stop":1766426078672}

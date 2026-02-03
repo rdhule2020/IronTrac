@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SmokeSuite">
+
+	<listeners>
+		<listener class-name="utilities.ExtentReportManager" />
+		<listener class-name="utilities.MyTransformer" />
+	</listeners>
+	<test thread-count="5" name="Test">
+		<parameter name="os" value="Windows" />
+		<parameter name="Browser" value="chrome" />
+		<classes>
+			<class name="testCases.LM_TC001_VerifyScrapReasonFunctionality" />
+			<class name="testCases.LM_TC002_VerifyUpdateScrapReason" />
+			<class name="testCases.LM_TC003_VerifyNominalSizeFunctionality" />
+			<class name="testCases.LM_TC004_VerifyFamilyfeature" />
+			<class name="testCases.LM_TC005_VerifyStyleFeature" />
+			<class name="testCases.LM_TC006_VerifyManufacturerFeature" />
+			<class name="testCases.LM_TC007_VerifyDegreeFeature" />
+			<class name="testCases.LM_TC008_VerifyLengthFeature" />
+			<class name="testCases.LM_TC009_VerifyServiceFeature" />
+			<class name="testCases.LM_TC010_VerifyCWPFeature" />
+			<class name="testCases.LM_TC011_VerifyODFeature" />
+			<class name="testCases.LM_TC012_VerifyIDFeature" />
+			<class name="testCases.LM_TC013_VerifyEndConnectionSize" />
+			<class name="testCases.LM_TC014_verifyEndConfigurationPage" />
+			<class name="testCases.LM_TC015_VerifyEndConnectionFeature" />
+			<!-- <class name="testCases.TC1003_Verify_the_functionalty_Of_Part_creation_in_Recert_Tenant"/> -->
+			<!-- <class name="testCases.TC1006_Verify_the_functionality_of_Inventory_list_creation_in_Recert_tenant"/> -->
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

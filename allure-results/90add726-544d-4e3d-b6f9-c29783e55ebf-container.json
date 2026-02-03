@@ -1,0 +1,1 @@
+{"uuid":"90add726-544d-4e3d-b6f9-c29783e55ebf","name":"Suite","children":["61d9f4ea-a9a9-44b5-8349-96928d722c34"],"befores":[{"name":"OpenConfiguration","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766765136676,"stop":1766765136687}],"afters":[],"start":1766765136633,"stop":1766765182831}

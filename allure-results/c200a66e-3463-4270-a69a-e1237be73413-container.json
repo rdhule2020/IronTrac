@@ -1,0 +1,1 @@
+{"uuid":"c200a66e-3463-4270-a69a-e1237be73413","name":"Failed suite [Suite]","children":["0f610815-c43b-405e-aed9-e7fcfe90b2c1"],"befores":[{"name":"OpenConfiguration","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766163648946,"stop":1766163648969}],"afters":[],"start":1766163648899,"stop":1766163698009}

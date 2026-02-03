@@ -1,0 +1,1 @@
+{"uuid":"cd75c60f-4be5-4e8c-91ac-de09c3b7d163","name":"SmokeSuite","children":["062b2ee8-ef93-47c6-a111-f7c4fab6909c"],"befores":[{"name":"OpenConfiguration","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1768587938829,"stop":1768587938846}],"afters":[],"start":1768587938736,"stop":1768588992307}
