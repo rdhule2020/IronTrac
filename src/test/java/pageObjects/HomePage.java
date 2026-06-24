@@ -47,7 +47,7 @@ public class HomePage extends BasePage {
 		txt_tenantName.sendKeys(Keys.ENTER);
 	}
 
-	public void click_Customer() {
+	public void click_CustomersModule() {
 		wait.until(ExpectedConditions.elementToBeClickable(btn_Customer)).click();
 	}
 
@@ -103,4 +103,8 @@ public class HomePage extends BasePage {
 	{
 		click_ElementByJS(SubModule_Facilities);
 	}
+	
+	
+	
+	//==========================================
 }

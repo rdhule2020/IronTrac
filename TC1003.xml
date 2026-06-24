@@ -7,7 +7,7 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 		<parameter name="os" value="Windows" />
-		<parameter name="Browser" value="chrome" />
+		<parameter name="browser" value="chrome" />
     <classes>
       <class name="testCases.TC1003_Verify_the_functionalty_Of_Part_creation_in_Recert_Tenant"/>
     </classes>

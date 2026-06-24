@@ -3,21 +3,22 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <listeners>
     <listener class-name="utilities.ExtentReportManager"/>
+    <listener class-name="utilities.MyTransformer"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <parameter name="os" value="Windows"/>
-    <parameter name="Browser" value="chrome"/>
+    <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.LM_TC001_VerifyScrapReasonFunctionality">
+      <class name="testCases.TC1005_Verify_the_functionaliy_of_Asset_creation_in_Recert_tenant">
         <methods>
-          <include name="Verify_ScrapReasonFunctionality"/>
           <include name="tearDown"/>
           <include name="LogOut"/>
           <include name="Login"/>
           <include name="setup"/>
+          <include name="verify_functionaliy_of_Asset_creation_in_Recert_tenant"/>
           <include name="OpenConfiguration"/>
         </methods>
-      </class> <!-- testCases.LM_TC001_VerifyScrapReasonFunctionality -->
+      </class> <!-- testCases.TC1005_Verify_the_functionaliy_of_Asset_creation_in_Recert_tenant -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

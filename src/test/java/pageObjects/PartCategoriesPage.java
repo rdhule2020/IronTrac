@@ -15,7 +15,7 @@ public class PartCategoriesPage extends BasePage {
 
 	@FindBy(xpath = "//span[text()='Nominal Size']")
 	WebElement tab_NominalSize;
-	@FindBy(xpath = "//span[@class='k-button-text']")
+	@FindBy(xpath = "//span[@class='k-button-text']//span[text()='Add New']")
 	WebElement btn_AddNewNS;
 
 	public void Expand_NominalSize() {
@@ -27,13 +27,13 @@ public class PartCategoriesPage extends BasePage {
 	}
 
 	// Family
-	@FindBy(xpath = "//span[text()='Family']")
-	WebElement tab_Family;
+	@FindBy(xpath = "//span[text()='Family Code']")
+	WebElement tab_FamilyCode;
 	@FindBy(xpath = "//span[text()='Add New']")
 	WebElement btn_AddNewFamily;
 
 	public void Expand_Family() {
-		Click_Element(tab_Family);
+		Click_Element(tab_FamilyCode);
 	}
 
 	public void Click_AddNewFamily() {

@@ -36,7 +36,7 @@ public class BaseClass {
 	
 	protected static WebDriver driver;
 	protected static ExcelUtility excel;
-	protected static Properties p;
+	public static Properties p;
 	protected static Properties customer;
 	protected static Properties LM;
 	public Logger logger; //log4j
@@ -65,7 +65,7 @@ public class BaseClass {
 	
 	
 	@BeforeClass
-	@Parameters({"os", "Browser"})
+	@Parameters({"os", "browser"})
 	public void setup(String os, String br) throws IOException
 	{
 		

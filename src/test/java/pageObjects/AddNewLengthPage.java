@@ -28,12 +28,12 @@ public class AddNewLengthPage extends BasePage{
 	
 	public void set_LengthName(String value)
 	{
-		txt_NameLength.sendKeys(value);
+		wait.until(ExpectedConditions.visibilityOf(txt_NameLength)).sendKeys(value);
 	}
 	
 	public void set_SearchLength(String value)
 	{
-		txt_SearchLength.sendKeys(value);
+		wait.until(ExpectedConditions.visibilityOf(txt_SearchLength)).sendKeys(value);
 	}
 	
 	public void click_CancelLength()
@@ -59,7 +59,7 @@ public class AddNewLengthPage extends BasePage{
 	public void click_EditLength()
 	{
 		Click_Element(btn_EditLength);
-		txt_NameLength.clear();
+		wait.until(ExpectedConditions.visibilityOf(txt_NameLength)).clear();
 	}
 	
 	public void click_DeleteLength()

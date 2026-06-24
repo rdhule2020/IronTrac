@@ -11,7 +11,7 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 		<parameter name="os" value="Windows" />
-		<parameter name="Browser" value="chrome" />
+		<parameter name="browser" value="edge" />
 		<classes>
 			<class name="testCases.TC000_VerifyLoginFunctionality" />
 		</classes>

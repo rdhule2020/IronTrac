@@ -52,11 +52,34 @@ public class ExtentReportManager implements ITestListener {
 		String os = testContext.getCurrentXmlTest().getParameter("os");
 		extent.setSystemInfo("Operating System", os);
 		
-		String browser = testContext.getCurrentXmlTest().getParameter("browser");
-		if (browser == null) {
+		/*
+		 * String browser = testContext.getCurrentXmlTest().getParameter("browser"); if
+		 * (browser == null) { browser = testContext.getSuite().getParameter("browser");
+		 * } extent.setSystemInfo("Browser", browser);
+		 */
+		
+
+		// src/test/java/utilities/ExtentReportManager.java
+		String browser = System.getProperty("browser"); // allow -Dbrowser=chrome
+		if (browser == null || browser.isEmpty()) {
+		    browser = testContext.getCurrentXmlTest().getParameter("browser");
+		}
+		if (browser == null || browser.isEmpty()) {
 		    browser = testContext.getSuite().getParameter("browser");
 		}
+		if (browser == null || browser.isEmpty()) {
+		    try {
+		        String prop = BaseClass.p.getProperty("browser"); // optional config fallback
+		        if (prop != null && !prop.isEmpty()) {
+		            browser = prop;
+		        }
+		    } catch (Exception ignored) { }
+		}
+		if (browser == null || browser.isEmpty()) {
+		    browser = "Unknown";
+		}
 		extent.setSystemInfo("Browser", browser);
+
 		
 		List<String> includedGroups = testContext.getCurrentXmlTest().getIncludedGroups();
 		if(!includedGroups.isEmpty()) {

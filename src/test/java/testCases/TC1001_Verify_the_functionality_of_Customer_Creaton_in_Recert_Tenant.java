@@ -32,10 +32,10 @@ public class TC1001_Verify_the_functionality_of_Customer_Creaton_in_Recert_Tenan
 		home = new HomePage(driver);
 		home.remove_Tenant();
 		logger.info("Select Recert Tenant / Send Tenant Name as Recert");
-		home.set_Tenant(p.getProperty("Tenant"));
+		home.set_Tenant(p.getProperty("Tenant1"));
 
 		logger.info("Select Customer from left menu");
-		home.click_Customer();
+		home.click_CustomersModule();
 
 		// Write a script to add new customer
 		CustomerPage cust = new CustomerPage(driver);

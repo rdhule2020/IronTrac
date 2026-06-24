@@ -8,7 +8,7 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 		<parameter name="os" value="Windows" />
-		<parameter name="Browser" value="chrome" />
+		<parameter name="browser" value="chrome" />
 		<classes>
 			<class name="testCases.LM_TC001_VerifyScrapReasonFunctionality" />
 			<class name="testCases.LM_TC002_VerifyUpdateScrapReason" />

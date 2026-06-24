@@ -27,7 +27,7 @@ public class ListManagerPage extends BasePage {
 	// WebElement & Methods Section : Scrap Reasons
 	@FindBy(xpath = "//span[@class='k-link ng-star-inserted']//span[text()='Scrap Reasons']")
 	WebElement tab_ScrapReasons;
-	@FindBy(xpath = "//button[@role='button']//span[text()='Add Reason']")
+	@FindBy(xpath = "//button//span[text()='Add Reason']")
 	WebElement btn_AddReason;
 	
 	@FindBy(xpath="//textarea[@placeholder='Enter Text']")WebElement txt_AddNewReason;

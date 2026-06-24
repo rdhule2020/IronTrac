@@ -25,7 +25,6 @@ public class BasePage {
 		this.driver = driver;
 		this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		PageFactory.initElements(driver, this);
-
 	}
 
 	public void Click_Element(WebElement element) {

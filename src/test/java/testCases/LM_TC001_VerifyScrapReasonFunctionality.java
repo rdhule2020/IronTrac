@@ -63,31 +63,5 @@ public class LM_TC001_VerifyScrapReasonFunctionality extends BaseClass{
 		
 	}
 	
-	
-	
-	
-	
-	
-	
-	//@Test(priority =2)
-//	public void Verify_ScrapReasonFunctionality()
-	//{
-
-		
-		
-		
-//		
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-//		logger.info("");
-		
-// 	}
-	
 
 }

@@ -7,58 +7,18 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <parameter name="os" value="Windows"/>
-    <parameter name="Browser" value="chrome"/>
+    <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.LM_TC015_VerifyEndConnectionFeature">
+      <class name="testCases.LM_TC004_VerifyFamilyfeature">
         <methods>
-          <include name="tearDown"/>
-          <include name="LogOut"/>
-          <include name="Login"/>
-          <include name="setup"/>
-          <include name="OpenConfiguration"/>
-          <include name="verify_Create_Update_Delete_EndConnectionPage"/>
-        </methods>
-      </class> <!-- testCases.LM_TC015_VerifyEndConnectionFeature -->
-      <class name="testCases.LM_TC001_VerifyScrapReasonFunctionality">
-        <methods>
-          <include name="Verify_ScrapReasonFunctionality"/>
+          <include name="verify_CreateFamily"/>
           <include name="tearDown"/>
           <include name="LogOut"/>
           <include name="Login"/>
           <include name="setup"/>
           <include name="OpenConfiguration"/>
         </methods>
-      </class> <!-- testCases.LM_TC001_VerifyScrapReasonFunctionality -->
-      <class name="testCases.LM_TC012_VerifyIDFeature">
-        <methods>
-          <include name="tearDown"/>
-          <include name="LogOut"/>
-          <include name="Login"/>
-          <include name="verify_Create_Update_Delete_ID"/>
-          <include name="setup"/>
-          <include name="OpenConfiguration"/>
-        </methods>
-      </class> <!-- testCases.LM_TC012_VerifyIDFeature -->
-      <class name="testCases.LM_TC011_VerifyODFeature">
-        <methods>
-          <include name="tearDown"/>
-          <include name="LogOut"/>
-          <include name="Login"/>
-          <include name="setup"/>
-          <include name="verify_create_Update_Delete_ODfeature"/>
-          <include name="OpenConfiguration"/>
-        </methods>
-      </class> <!-- testCases.LM_TC011_VerifyODFeature -->
-      <class name="testCases.LM_TC010_VerifyCWPFeature">
-        <methods>
-          <include name="verify_Create_Update_Delete_CWP"/>
-          <include name="tearDown"/>
-          <include name="LogOut"/>
-          <include name="Login"/>
-          <include name="setup"/>
-          <include name="OpenConfiguration"/>
-        </methods>
-      </class> <!-- testCases.LM_TC010_VerifyCWPFeature -->
+      </class> <!-- testCases.LM_TC004_VerifyFamilyfeature -->
       <class name="testCases.LM_TC006_VerifyManufacturerFeature">
         <methods>
           <include name="tearDown"/>
@@ -69,16 +29,6 @@
           <include name="OpenConfiguration"/>
         </methods>
       </class> <!-- testCases.LM_TC006_VerifyManufacturerFeature -->
-      <class name="testCases.LM_TC008_VerifyLengthFeature">
-        <methods>
-          <include name="tearDown"/>
-          <include name="LogOut"/>
-          <include name="Login"/>
-          <include name="setup"/>
-          <include name="OpenConfiguration"/>
-          <include name="verify_Create_Update_Delete_Length"/>
-        </methods>
-      </class> <!-- testCases.LM_TC008_VerifyLengthFeature -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [SmokeSuite] -->

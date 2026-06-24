@@ -15,8 +15,8 @@ public class AddNewFamilyPage extends BasePage{
 	
 	//Add New Family Page
 	
-		@FindBy(xpath = "//input[@placeholder='Enter Family Name']")
-		WebElement txt_FamilyName;
+		@FindBy(xpath = "//input[@placeholder='Enter Family Code']")
+		WebElement txt_FamilyCode;
 		@FindBy(xpath="//input[@placeholder='Select Category']")WebElement txt_PartCategories;
 		@FindBy(xpath = "//div[@class='k-list-content']//ul//li")
 		List<WebElement> list_PartCategory;
@@ -40,7 +40,7 @@ public class AddNewFamilyPage extends BasePage{
 		
 		public void set_FamilyName(String value)
 		{
-			txt_FamilyName.sendKeys(value);
+			txt_FamilyCode.sendKeys(value);
 		}
 		
 		public void Select_PressureTestCategory(String value)
